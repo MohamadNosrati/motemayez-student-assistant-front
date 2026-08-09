@@ -1,19 +1,19 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
-import './App.css'
-import { Landing } from './pages/Landing'
-import Chat from './pages/Chat'
-
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import "./App.css";
+import { Landing } from "./pages/Landing";
+import Chat from "./pages/Chat";
+import { AdminPage } from "./pages/AdminPage";
 
 function App() {
-    return (
-          <BrowserRouter>
+  return (
+    <BrowserRouter>
       <Routes>
         <Route path="/" element={<Landing />} />
-         <Route path="/chat" element={<Chat />} />
+        <Route path="/chat" element={<Chat />} />
+        <Route path="/panel" element={<AdminPage />} />
       </Routes>
     </BrowserRouter>
-      // <Landing/>
-    )
+  );
 }
 
-export default App
+export default App;
